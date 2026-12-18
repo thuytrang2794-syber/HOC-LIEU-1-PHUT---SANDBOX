@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bình dân học vụ số 360° – Kỹ năng số 1 phút & Sandbox</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background-color: #f0f6ff;
+      color: #1e293b;
+    }
+    @keyframes bounceArrow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    .guide-arrow {
+      display: inline-block;
+      animation: bounceArrow 1s infinite;
+      color: #dc2626;
+      font-weight: 800;
+    }
+    .highlight-step {
+      border: 3px solid #dc2626 !important;
+      box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.2);
+      transition: all 0.3s ease;
+    }
+    .tab-active {
+      background-color: #1d4ed8;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.3);
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-16">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-800 via-blue-700 to-sky-600 text-white py-6 px-4 shadow-lg">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-block bg-yellow-400 text-blue-950 font-bold text-xs md:text-sm px-3 py-1 rounded-full mb-2">
+        TRƯỜNG TIỂU HỌC CÂY GÁO B • ĐỒNG NAI
+      </div>
+      <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight">
+        BÌNH DÂN HỌC VỤ SỐ 360°
+      </h1>
+      <p class="mt-2 text-blue-100 text-base md:text-lg max-w-2xl mx-auto">
+        Học liệu <strong>“Kỹ năng số 1 phút”</strong> & Phòng thực hành giả lập an toàn (<strong>Sandbox</strong>) – Thực hành thoải mái, không sợ sai sót, không mất tiền thật.
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Navigation -->
+  <main class="max-w-5xl mx-auto px-4 mt-6">
+    <div class="grid grid-cols-2 gap-3 bg-white p-2 rounded-2xl shadow-md mb-8">
+      <button type="button" id="btnTabLessons" onclick="switchMainTab('lessons')" class="tab-active py-3.5 px-4 rounded-xl font-bold text-base md:text-lg transition flex items-center justify-center gap-2">
+        🎬 <span>Kỹ năng số 1 phút</span>
+      </button>
+      <button type="button" id="btnTabSandbox" onclick="switchMainTab('sandbox')" class="py-3.5 px-4 rounded-xl font-bold text-base md:text-lg text-slate-700 hover:bg-blue-50 transition flex items-center justify-center gap-2">
+        🛡️ <span>Thực hành giả lập (Sandbox)</span>
+      </button>
+    </div>
+
+    <!-- SECTION 1: HỌC LIỆU KỸ NĂNG SỐ 1 PHÚT -->
+    <section id="sectionLessons" class="space-y-6">
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-4 rounded-r-xl">
+        <h2 class="text-xl font-extrabold text-blue-900">📚 Kho bài học siêu ngắn (dưới 60 giây)</h2>
+        <p class="text-slate-700 mt-1">Bấm xem video trực tiếp bên dưới. Nếu mạng yếu hoặc điện thoại không phát được khung video, cô/bác hãy bấm nút <strong>“Mở trên YouTube”</strong> ngay bên dưới mỗi bài.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Video 1: Cài đặt VNeID -->
+        <article class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col">
+          <div class="bg-red-600 text-white px-4 py-2 font-bold text-sm flex justify-between items-center">
+            <span>BÀI 1 • CÀI ĐẶT & KÍCH HOẠT VNeID</span>
+            <span class="bg-white/20 px-2 py-0.5 rounded-full text-xs">⏱ ~1 phút</span>
+          </div>
+          <div class="aspect-video bg-slate-900">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/eDRlFTc199g"
+              title="Hướng dẫn cài đặt VNeID"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div>
+              <h3 class="font-bold text-lg text-slate-900">Hướng dẫn cài đặt VNeID</h3>
+              <p class="text-slate-600 text-sm mt-1">Các bước tải ứng dụng VNeID chính chủ từ Bộ Công an, đăng ký tài khoản và kích hoạt định danh điện tử.</p>
+            </div>
+            <a href="https://youtu.be/eDRlFTc199g" target="_blank" rel="noopener noreferrer"
+              class="w-full text-center bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 font-bold py-2.5 px-4 rounded-xl transition">
+              ▶️ Mở trên YouTube
+            </a>
+          </div>
+        </article>
+
+        <!-- Video 2: Nộp hồ sơ Dịch vụ công -->
+        <article class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col">
+          <div class="bg-blue-700 text-white px-4 py-2 font-bold text-sm flex justify-between items-center">
+            <span>BÀI 2 • NỘP HỒ SƠ DỊCH VỤ CÔNG</span>
+            <span class="bg-white/20 px-2 py-0.5 rounded-full text-xs">⏱ ~1 phút</span>
+          </div>
+          <div class="aspect-video bg-slate-900">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/KqcAJOnTggQ"
+              title="Hướng dẫn nộp hồ sơ dịch vụ công"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div>
+              <h3 class="font-bold text-lg text-slate-900">Nộp hồ sơ Dịch vụ công trực tuyến</h3>
+              <p class="text-slate-600 text-sm mt-1">Chọn đúng thủ tục, điền thông tin biểu mẫu, đính kèm ảnh chụp giấy tờ và theo dõi mã hồ sơ.</p>
+            </div>
+            <div class="flex gap-2">
+              <a href="https://youtu.be/KqcAJOnTggQ" target="_blank" rel="noopener noreferrer"
+                class="flex-1 text-center bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 font-bold py-2.5 px-3 rounded-xl transition">
+                ▶️ Mở YouTube
+              </a>
+              <button type="button" onclick="openSandboxApp('dvc')"
+                class="flex-1 bg-blue-700 hover:bg-blue-800 text-white font-bold py-2.5 px-3 rounded-xl transition">
+                🛡️ Tập nộp thử
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Video 3: Đặt lịch khám chữa bệnh trên VNeID -->
+        <article class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col">
+          <div class="bg-emerald-600 text-white px-4 py-2 font-bold text-sm flex justify-between items-center">
+            <span>BÀI 3 • ĐẶT LỊCH KHÁM BỆNH TRÊN VNeID</span>
+            <span class="bg-white/20 px-2 py-0.5 rounded-full text-xs">⏱ Short</span>
+          </div>
+          <div class="aspect-video bg-slate-900">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/32k4m-Cbxk4"
+              title="Đặt lịch khám chữa bệnh trên VNeID"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div>
+              <h3 class="font-bold text-lg text-slate-900">Đặt lịch khám chữa bệnh trên VNeID</h3>
+              <p class="text-slate-600 text-sm mt-1">Sử dụng Sổ sức khỏe điện tử trên VNeID để chọn bệnh viện, giờ khám giúp tiết kiệm thời gian chờ đợi.</p>
+            </div>
+            <a href="https://www.youtube.com/shorts/32k4m-Cbxk4?feature=share" target="_blank" rel="noopener noreferrer"
+              class="w-full text-center bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold py-2.5 px-4 rounded-xl transition">
+              ▶️ Mở trên YouTube
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4: Thanh toán học phí -->
+        <article class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col">
+          <div class="bg-amber-500 text-blue-950 px-4 py-2 font-bold text-sm flex justify-between items-center">
+            <span>BÀI 4 • THANH TOÁN HỌC PHÍ KHÔNG TIỀN MẶT</span>
+            <span class="bg-black/10 px-2 py-0.5 rounded-full text-xs">⏱ 3 bước</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between bg-amber-50/40">
+            <ol class="space-y-3 text-slate-800 text-base">
+              <li class="flex gap-3">
+                <span class="w-7 h-7 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center shrink-0">1</span>
+                <span>Mở ứng dụng ngân hàng &rarr; chọn mục <strong>Thanh toán hóa đơn</strong> &rarr; <strong>Học phí</strong>.</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="w-7 h-7 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center shrink-0">2</span>
+                <span>Chọn trường <strong>Tiểu học Cây Gáo B</strong> &rarr; nhập <strong>Tên học sinh / Lớp</strong> hoặc Mã học sinh.</span>
+              </li>
+              <li class="flex gap-3">
+                <span class="w-7 h-7 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center shrink-0">3</span>
+                <span>Kiểm tra kỹ <strong>Họ tên con & Số tiền</strong> rồi mới xác nhận thanh toán.</span>
+              </li>
+            </ol>
+            <button type="button" onclick="openSandboxApp('tuition')"
+              class="mt-5 w-full bg-amber-500 hover:bg-amber-600 text-blue-950 font-extrabold py-3 px-4 rounded-xl shadow transition text-base">
+              🛡️ Vào thực hành đóng học phí giả lập ngay
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PHÒNG THỰC HÀNH GIẢ LẬP AN TOÀN (SANDBOX) -->
+    <section id="sectionSandbox" class="hidden space-y-6">
+      <div class="bg-emerald-50 border-2 border-emerald-500 p-4 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold text-emerald-900">🛡️ CHẾ ĐỘ THỰC HÀNH GIẢ LẬP AN TOÀN (SANDBOX)</h2>
+          <p class="text-emerald-800 text-sm md:text-base">Đây là phần mềm mô phỏng. Mọi thông tin nhập vào đều <strong>không gửi đi thật và không bị trừ tiền</strong>. Hãy làm theo <strong>mũi tên đỏ</strong> hướng dẫn nhé!</p>
+        </div>
+        <div class="flex gap-2 shrink-0">
+          <button type="button" id="btnAppTuition" onclick="openSandboxApp('tuition')"
+            class="bg-blue-700 text-white font-bold py-2.5 px-4 rounded-xl shadow text-sm md:text-base">
+            1. Đóng học phí
+          </button>
+          <button type="button" id="btnAppDvc" onclick="openSandboxApp('dvc')"
+            class="bg-white text-slate-700 border border-slate-300 font-bold py-2.5 px-4 rounded-xl text-sm md:text-base">
+            2. Nộp hồ sơ DVC
+          </button>
+        </div>
+      </div>
+
+      <!-- SANDBOX 1: ĐÓNG HỌC PHÍ QUA NGÂN HÀNG -->
+      <div id="sandboxTuition" class="max-w-lg mx-auto bg-white rounded-3xl shadow-xl border-4 border-slate-800 overflow-hidden">
+        <div class="bg-gradient-to-r from-emerald-700 to-teal-600 text-white p-4 flex items-center justify-between">
+          <div>
+            <div class="text-xs opacity-90">ỨNG DỤNG NGÂN HÀNG (MÔ PHỎNG)</div>
+            <div class="font-extrabold text-lg">💳 Thanh toán Học phí</div>
+          </div>
+          <span class="bg-yellow-400 text-slate-900 text-xs font-extrabold px-2.5 py-1 rounded-full">AN TOÀN</span>
+        </div>
+
+        <div class="p-5 space-y-5">
+          <div class="bg-slate-100 rounded-xl p-3 text-sm font-semibold text-slate-700 flex items-center justify-between">
+            <span id="tuitionGuideText">👉 Bước 1: Nhập tên học sinh bất kỳ rồi bấm <strong>Tìm học sinh</strong></span>
+            <button type="button" onclick="resetTuition()" class="text-blue-700 underline text-xs shrink-0 ml-2">Làm lại</button>
+          </div>
+
+          <div id="tuitionStep1Box" class="p-3 rounded-2xl border-2 border-slate-200 highlight-step space-y-3">
+            <div class="flex items-center gap-2 text-red-600 font-bold text-sm" id="tuitionArrow1">
+              <span class="guide-arrow text-xl">👇</span> BƯỚC 1: Tự nhập tên học sinh cần đóng học phí
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1">Trường học</label>
+              <input type="text" value="Trường Tiểu học Cây Gáo B (Đồng Nai)" readonly
+                class="w-full bg-slate-100 border border-slate-300 rounded-xl px-3.5 py-2.5 text-slate-700 font-semibold text-sm" />
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1">Tên học sinh <span class="text-red-600">*</span></label>
+              <input id="inputStudentName" type="text" placeholder="Để trống - Hãy gõ họ tên học sinh..."
+                class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3.5 py-3 text-base outline-none" />
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-sm font-bold text-slate-700 mb-1">Lớp (tùy chọn)</label>
+                <input id="inputStudentClass" type="text" placeholder="VD: 4.4"
+                  class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3.5 py-2.5 text-base outline-none" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold text-slate-700 mb-1">Mã HS (tùy chọn)</label>
+                <input id="inputStudentCode" type="text" placeholder="VD: 20260404"
+                  class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3.5 py-2.5 text-base outline-none" />
+              </div>
+            </div>
+            <button type="button" id="btnSearchStudent" onclick="searchStudentTuition()"
+              class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3 rounded-xl shadow text-base transition">
+              🔍 Tìm học sinh & Xem hóa đơn
+            </button>
+          </div>
+
+          <div id="tuitionStep2Box" class="hidden p-4 rounded-2xl border-2 border-slate-200 bg-emerald-50/50 space-y-3">
+            <div class="flex items-center gap-2 text-red-600 font-bold text-sm" id="tuitionArrow2">
+              <span class="guide-arrow text-xl">👇</span> BƯỚC 2: Kiểm tra kỹ tên con rồi bấm Xác nhận
+            </div>
+            <div class="bg-white p-3.5 rounded-xl border border-slate-200 space-y-1.5 text-sm md:text-base">
+              <div class="flex justify-between"><span class="text-slate-500">Học sinh:</span> <strong id="resStudentName" class="text-slate-900"></strong></div>
+              <div class="flex justify-between"><span class="text-slate-500">Lớp:</span> <strong id="resStudentClass" class="text-slate-900"></strong></div>
+              <div class="flex justify-between"><span class="text-slate-500">Nội dung:</span> <strong class="text-slate-900">Tiền ăn & phí dịch vụ (Giả lập)</strong></div>
+              <hr class="my-1">
+              <div class="flex justify-between text-lg"><span class="text-slate-600 font-bold">Số tiền:</span> <strong class="text-red-600">250.000 đ (Demo)</strong></div>
+            </div>
+            <button type="button" onclick="confirmTuitionPayment()"
+              class="w-full bg-blue-700 hover:bg-blue-800 text-white font-extrabold py-3.5 rounded-xl shadow text-base transition">
+              ✅ Xác nhận thanh toán giả lập
+            </button>
+          </div>
+
+          <div id="tuitionStep3Box" class="hidden p-5 rounded-2xl bg-green-100 border-2 border-green-500 text-center space-y-2">
+            <div class="text-4xl">🎉</div>
+            <h3 class="text-xl font-extrabold text-green-900">Đóng học phí giả lập thành công!</h3>
+            <p class="text-green-800 text-sm">Cô/bác đã thực hiện đúng thao tác. <strong>Không có tiền thật nào bị trừ.</strong></p>
+            <p id="tuitionReceiptInfo" class="text-xs bg-white/80 rounded-lg p-2 font-mono text-slate-700"></p>
+            <button type="button" onclick="resetTuition()" class="mt-2 bg-green-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm">
+              🔄 Thực hành lại với học sinh khác
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SANDBOX 2: NỘP HỒ SƠ DỊCH VỤ CÔNG -->
+      <div id="sandboxDvc" class="hidden max-w-lg mx-auto bg-white rounded-3xl shadow-xl border-4 border-slate-800 overflow-hidden">
+        <div class="bg-gradient-to-r from-red-700 to-rose-600 text-white p-4 flex items-center justify-between">
+          <div>
+            <div class="text-xs opacity-90">CỔNG DỊCH VỤ CÔNG (MÔ PHỎNG)</div>
+            <div class="font-extrabold text-lg">📄 Nộp hồ sơ trực tuyến</div>
+          </div>
+          <span class="bg-yellow-400 text-slate-900 text-xs font-extrabold px-2.5 py-1 rounded-full">AN TOÀN</span>
+        </div>
+
+        <div class="p-5 space-y-4">
+          <div class="bg-slate-100 rounded-xl p-3 text-sm font-semibold text-slate-700 flex items-center justify-between">
+            <span id="dvcGuideText">👉 Bước 1: Tự chọn danh mục & điền các ô đang để trống</span>
+            <button type="button" onclick="resetDvc()" class="text-blue-700 underline text-xs shrink-0 ml-2">Làm lại</button>
+          </div>
+
+          <form id="dvcForm" onsubmit="submitDvcForm(event)" class="space-y-4">
+            <div id="dvcStep1Box" class="p-3 rounded-2xl border-2 border-slate-200 highlight-step space-y-3">
+              <div class="flex items-center gap-2 text-red-600 font-bold text-sm" id="dvcArrow1">
+                <span class="guide-arrow text-xl">👇</span> BƯỚC 1: Điền các danh mục cần đăng ký (đang để trống)
+              </div>
+
+              <div>
+                <label class="block text-sm font-bold text-slate-700 mb-1">Danh mục thủ tục cần đăng ký <span class="text-red-600">*</span></label>
+                <select id="dvcCategory" required
+                  class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3 py-2.5 text-base bg-white outline-none">
+                  <option value="">-- Để trống: Bấm vào đây để chọn thủ tục --</option>
+                  <option value="Đăng ký khai sinh">Đăng ký khai sinh</option>
+                  <option value="Xác nhận thông tin cư trú">Xác nhận thông tin cư trú</option>
+                  <option value="Chứng thực bản sao điện tử">Chứng thực bản sao điện tử</option>
+                  <option value="Đăng ký tạm trú / thường trú">Đăng ký tạm trú / thường trú</option>
+                  <option value="Thủ tục khác (tự ghi ở ghi chú)">Thủ tục khác</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-bold text-slate-700 mb-1">Họ và tên người nộp <span class="text-red-600">*</span></label>
+                <input id="dvcFullName" type="text" required placeholder="Để trống - Nhập họ và tên..."
+                  class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3.5 py-2.5 text-base outline-none" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-sm font-bold text-slate-700 mb-1">Số CCCD <span class="text-red-600">*</span></label>
+                  <input id="dvcCccd" type="text" required placeholder="Để trống - 12 số (giả lập)"
+                    class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3.5 py-2.5 text-base outline-none" />
+                </div>
+                <div>
+                  <label class="block text-sm font-bold text-slate-700 mb-1">Số điện thoại <span class="text-red-600">*</span></label>
+                  <input id="dvcPhone" type="tel" required placeholder="Để trống - Nhập SĐT"
+                    class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3.5 py-2.5 text-base outline-none" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-bold text-slate-700 mb-1">Nội dung / Địa chỉ liên hệ (tùy chọn)</label>
+                <textarea id="dvcNote" rows="2" placeholder="Để trống - Ghi chú thêm nếu cần..."
+                  class="w-full border-2 border-slate-300 focus:border-blue-600 rounded-xl px-3.5 py-2 text-base outline-none"></textarea>
+              </div>
+            </div>
+
+            <button type="submit"
+              class="w-full bg-red-700 hover:bg-red-800 text-white font-extrabold py-3.5 rounded-xl shadow text-base transition">
+              📤 Gửi hồ sơ giả lập (Không gửi thật)
+            </button>
+          </form>
+
+          <div id="dvcSuccessBox" class="hidden p-5 rounded-2xl bg-green-100 border-2 border-green-500 text-center space-y-2">
+            <div class="text-4xl">✅</div>
+            <h3 class="text-xl font-extrabold text-green-900">Nộp hồ sơ giả lập thành công!</h3>
+            <p class="text-green-800 text-sm">Dưới đây là mã hồ sơ mẫu để cô/bác làm quen cách tra cứu:</p>
+            <div class="bg-white rounded-xl p-3 text-left text-sm space-y-1 border border-green-300">
+              <div><strong>Mã hồ sơ demo:</strong> <span id="dvcCodeResult" class="font-mono text-red-600 font-bold"></span></div>
+              <div><strong>Thủ tục:</strong> <span id="dvcCatResult"></span></div>
+              <div><strong>Người nộp:</strong> <span id="dvcNameResult"></span></div>
+            </div>
+            <button type="button" onclick="resetDvc()" class="mt-2 bg-green-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm">
+              🔄 Tập nộp hồ sơ mới
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function switchMainTab(tab) {
+      const lessons = document.getElementById('sectionLessons');
+      const sandbox = document.getElementById('sectionSandbox');
+      const btnLessons = document.getElementById('btnTabLessons');
+      const btnSandbox = document.getElementById('btnTabSandbox');
+
+      if (tab === 'lessons') {
+        lessons.classList.remove('hidden');
+        sandbox.classList.add('hidden');
+        btnLessons.classList.add('tab-active');
+        btnLessons.classList.remove('text-slate-700');
+        btnSandbox.classList.remove('tab-active');
+        btnSandbox.classList.add('text-slate-700');
+      } else {
+        lessons.classList.add('hidden');
+        sandbox.classList.remove('hidden');
+        btnSandbox.classList.add('tab-active');
+        btnSandbox.classList.remove('text-slate-700');
+        btnLessons.classList.remove('tab-active');
+        btnLessons.classList.add('text-slate-700');
+      }
+    }
+
+    function openSandboxApp(app) {
+      switchMainTab('sandbox');
+      const tuition = document.getElementById('sandboxTuition');
+      const dvc = document.getElementById('sandboxDvc');
+      const btnTuition = document.getElementById('btnAppTuition');
+      const btnDvc = document.getElementById('btnAppDvc');
+
+      if (app === 'tuition') {
+        tuition.classList.remove('hidden');
+        dvc.classList.add('hidden');
+        btnTuition.className = 'bg-blue-700 text-white font-bold py-2.5 px-4 rounded-xl shadow text-sm md:text-base';
+        btnDvc.className = 'bg-white text-slate-700 border border-slate-300 font-bold py-2.5 px-4 rounded-xl text-sm md:text-base';
+      } else {
+        tuition.classList.add('hidden');
+        dvc.classList.remove('hidden');
+        btnDvc.className = 'bg-blue-700 text-white font-bold py-2.5 px-4 rounded-xl shadow text-sm md:text-base';
+        btnTuition.className = 'bg-white text-slate-700 border border-slate-300 font-bold py-2.5 px-4 rounded-xl text-sm md:text-base';
+      }
+    }
+
+    function searchStudentTuition() {
+      const name = document.getElementById('inputStudentName').value.trim();
+      const cls = document.getElementById('inputStudentClass').value.trim() || 'Chưa nhập lớp';
+      if (!name) {
+        alert('Cô/bác hãy nhập tên một học sinh bất kỳ vào ô đang để trống nhé!');
+        document.getElementById('inputStudentName').focus();
+        return;
+      }
+      document.getElementById('resStudentName').textContent = name;
+      document.getElementById('resStudentClass').textContent = cls;
+
+      document.getElementById('tuitionStep1Box').classList.remove('highlight-step');
+      document.getElementById('tuitionArrow1').classList.add('hidden');
+      document.getElementById('tuitionStep2Box').classList.remove('hidden');
+      document.getElementById('tuitionStep2Box').classList.add('highlight-step');
+      document.getElementById('tuitionGuideText').innerHTML = '👉 Bước 2: Kiểm tra lại tên học sinh rồi bấm <strong>Xác nhận thanh toán</strong>';
+    }
+
+    function confirmTuitionPayment() {
+      const name = document.getElementById('resStudentName').textContent;
+      const now = new Date().toLocaleString('vi-VN');
+      document.getElementById('tuitionStep2Box').classList.add('hidden');
+      document.getElementById('tuitionStep3Box').classList.remove('hidden');
+      document.getElementById('tuitionReceiptInfo').textContent = 'Biên lai DEMO • HS: ' + name + ' • Lúc: ' + now;
+      document.getElementById('tuitionGuideText').innerHTML = '🎉 Hoàn thành! Không có giao dịch thật nào xảy ra.';
+    }
+
+    function resetTuition() {
+      document.getElementById('inputStudentName').value = '';
+      document.getElementById('inputStudentClass').value = '';
+      document.getElementById('inputStudentCode').value = '';
+      document.getElementById('tuitionStep1Box').classList.add('highlight-step');
+      document.getElementById('tuitionArrow1').classList.remove('hidden');
+      document.getElementById('tuitionStep2Box').classList.add('hidden');
+      document.getElementById('tuitionStep2Box').classList.remove('highlight-step');
+      document.getElementById('tuitionStep3Box').classList.add('hidden');
+      document.getElementById('tuitionGuideText').innerHTML = '👉 Bước 1: Nhập tên học sinh bất kỳ rồi bấm <strong>Tìm học sinh</strong>';
+    }
+
+    function submitDvcForm(e) {
+      e.preventDefault();
+      const cat = document.getElementById('dvcCategory').value;
+      const name = document.getElementById('dvcFullName').value.trim();
+      const code = 'DVC-DEMO-' + Math.floor(100000 + Math.random() * 900000);
+
+      document.getElementById('dvcCodeResult').textContent = code;
+      document.getElementById('dvcCatResult').textContent = cat;
+      document.getElementById('dvcNameResult').textContent = name;
+
+      document.getElementById('dvcForm').classList.add('hidden');
+      document.getElementById('dvcSuccessBox').classList.remove('hidden');
+      document.getElementById('dvcGuideText').innerHTML = '🎉 Hoàn thành thực hành nộp hồ sơ giả lập!';
+    }
+
+    function resetDvc() {
+      document.getElementById('dvcForm').reset();
+      document.getElementById('dvcForm').classList.remove('hidden');
+      document.getElementById('dvcSuccessBox').classList.add('hidden');
+      document.getElementById('dvcGuideText').innerHTML = '👉 Bước 1: Tự chọn danh mục & điền các ô đang để trống';
+    }
+  </script>
+</body>
+</html>
